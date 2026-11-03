@@ -33,7 +33,7 @@ def verify_state(repo, state, requests=None) -> bool:
         # Wszystkie ograniczenia nałożone na ten konkretny pakiet muszą być spełnione
         return all(version_matches(inst_ver_tuple, op, tgt) for op, tgt in constraints)
 
-    # Sprawdzenie, czy każda zainstalowana wersja w ogóle istnieje w repozytorium
+    # 1. Sprawdzenie, czy każda zainstalowana wersja w ogóle istnieje w repozytorium
     for pkg, (raw_ver, ver_tuple, is_manual) in state.installed.items():
         if pkg not in repo.packages:
             violations.append(f"Zainstalowany pakiet '{pkg}' nie istnieje w repozytorium.")
@@ -43,14 +43,13 @@ def verify_state(repo, state, requests=None) -> bool:
 
     # Weryfikacja wymagań i konfliktów dla każdego zainstalowanego pakietu
     for pkg, (raw_ver, ver_tuple, _) in state.installed.items():
-
         # Zabezpieczenie przed błędem, gdy pakietu nie ma w repozytorium
         if pkg not in repo.packages or ver_tuple not in repo.packages[pkg]:
             continue
 
         ver_data = repo.packages[pkg][ver_tuple]
 
-        # Sprawdzanie wymagań
+        # Sprawdzanie wymagań (A2)
         for req in ver_data["requires"]:
             satisfied = False
 
@@ -63,9 +62,8 @@ def verify_state(repo, state, requests=None) -> bool:
             if not satisfied:
                 violations.append(f"Niespełnione wymaganie '{req.raw_text}' dla paczki {pkg}=={raw_ver}.")
 
-        # Sprawdzanie konfliktów
+        # Sprawdzanie konfliktów (A3)
         for conf in ver_data["conflicts"]:
-
             # Konflikty nie mogą mieć alternatyw, więc iteracja wykona się tylko raz na regułę
             for alt_pkg, constraints in conf.parsed:
                 if is_alternative_satisfied(alt_pkg, constraints):
@@ -89,7 +87,8 @@ def verify_state(repo, state, requests=None) -> bool:
 
     # Podsumowanie i wypisanie wyników
     if violations:
-        print("Znaleziono następujące naruszenia warunków:")
+        print("\n[WERYFIKACJA ZAKOŃCZONA NIEPOWODZENIEM]")
+        print("Znaleziono następujące naruszenia spójności środowiska:")
         for v in violations:
             print(f"{v}")
         return False

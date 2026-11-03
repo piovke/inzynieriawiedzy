@@ -30,7 +30,6 @@ def run_experiments():
         # Ilość reguł wrzuconych do Z3.Optimize()
         num_axioms = len(installer.opt.assertions())
 
-
         # WCZYTYWANIE ŻĄDAŃ
         requests_list = []
         raw_requests = []
@@ -72,18 +71,15 @@ def run_experiments():
 
             # Weryfikacja bez użycia solvera
             print("--- Logi weryfikacji ---")
-            try:
-                verify_state(repo, current_state, requests_list)
-                verification_result = "POZYTYWNA (brak naruszeń)"
-            except Exception as e:
-                verification_result = f"NEGATYWNA ({e})"
+            ok = verify_state(repo, current_state, requests_list)
+            verification_result = "POZYTYWNA (brak naruszeń)" if ok else "NEGATYWNA (patrz logi powyżej)"
             print("------------------------")
 
         else:
             result_str = "Brak rozwiązania"
             verification_result = "N/A"
 
-        # 6. WYPISANIE RAPORTU
+        # WYPISANIE RAPORTU
         print(f"[RAPORT] Liczba wersji: {num_versions}")
         print(f"[RAPORT] Liczba aksjomatów: {num_axioms}")
         print(f"[RAPORT] Żądanie: {request_str}")

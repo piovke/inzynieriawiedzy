@@ -53,7 +53,7 @@ class Installer:
                             self.opt.add(z3.Implies(var_pv, z3.Not(z3.Or(*conf_vars))))
 
     def install(self, requests_list):
-        """Znajduje rozwiązanie dla żądań R do pustego środowiska."""
+        """Znajduje rozwiązanie dla żądań R do pustego środowiska[cite: 4]."""
         requested_packages = set()
 
         # WYMUSZENIE INSTALACJI ŻĄDANYCH PAKIETÓW
@@ -105,6 +105,5 @@ class Installer:
                 print(f" + {p}")
             return installed
         else:
-            # Komunikat o braku rozwiązania
             print("Brak rozwiązania")
             return None
