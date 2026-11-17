@@ -1,0 +1,38 @@
+import sys
+from dataset import NetworkDescription, ProjectData
+from model import BayesianModelBuilder
+from inference import QueryEngine
+
+def main():
+    json_path = "przyklad/opis.json"
+    csv_path = "przyklad/test.csv"
+    queries_path = "przyklad/zapytania.txt"
+
+    try:
+        print(f"Wczytywawnie opisu z: {json_path}...")
+        desc =  NetworkDescription(json_path)
+        print("Opis wczytany poprawnie.")
+
+        print(f"\nWczytywanie danycch z: {csv_path}...")
+        dataset = ProjectData(csv_path, desc)
+        print("Dane wczytane poprawnie.\n")
+
+        print("\n--- BUDOWA I TRENING SIECI ---")
+        builder = BayesianModelBuilder(desc, dataset)
+        builder.build_structure()  # Krok 1: Struktura
+        builder.train_parameters_mle()  # Krok 2: Uczenie MLE
+        builder.analyze_largest_cpd()  # Krok 3: Analiza raportowa
+
+        print("\n--- WNIOSKOWANIE Z PLIKU ZAPYTANIA.TXT ---")
+        engine = QueryEngine(builder.model)
+        engine.process_queries_from_file(queries_path)
+
+
+    except ValueError as e:
+        print(f"Błąd: {e}.")
+        sys.exit(1)
+
+
+
+if __name__ == "__main__":
+    main()
