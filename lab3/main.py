@@ -5,17 +5,21 @@ from inference import QueryEngine
 
 def main():
     json_path = "przyklad/opis.json"
-    csv_path = "przyklad/test.csv"
+    csv_path = "przyklad/dane.csv"
+    test_csv_path = "przyklad/test.csv"
     queries_path = "przyklad/zapytania.txt"
 
     try:
         print(f"Wczytywawnie opisu z: {json_path}...")
-        desc =  NetworkDescription(json_path)
+        desc = NetworkDescription(json_path)
         print("Opis wczytany poprawnie.")
 
         print(f"\nWczytywanie danycch z: {csv_path}...")
         dataset = ProjectData(csv_path, desc)
         print("Dane wczytane poprawnie.\n")
+        dataset.print_statistics()
+
+        test_dataset = ProjectData(test_csv_path, desc, allow_missing=False)
 
         print("\n--- BUDOWA I TRENING SIECI ---")
         builder = BayesianModelBuilder(desc, dataset)

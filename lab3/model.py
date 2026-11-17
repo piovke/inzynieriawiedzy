@@ -53,4 +53,5 @@ class BayesianModelBuilder:
         unobserved = total_parent_configs - observed_parent_configs
 
         print(f"\nLiczba konfiguracji rodziców bez ani jednego wiersza w danych: {unobserved}")
-        print("Gdy brakuje ")
+        num_states = largest_cpd.cardinality[0]
+        print(f"Gdy brakuje danych dla konfiguracji rodziców, biblioteka wpisuje rozkład jednostajny (1/{num_states} = {1/num_states:.4f}).")

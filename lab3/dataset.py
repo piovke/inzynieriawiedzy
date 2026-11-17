@@ -1,3 +1,4 @@
+import csv
 import json
 import keyword
 import re
@@ -101,15 +102,23 @@ class NetworkDescription:
 
 
 class ProjectData:
-    def __init__(self, file_path, network_desc):
+    def __init__(self, file_path, network_desc, allow_missing=True):
         self.file_path = file_path
         self.network_desc = network_desc
+        self.allow_missing = allow_missing
 
         self.data = self._load_csv()
 
         self._validate_data()
 
     def _load_csv(self):
+        with open(self.file_path, 'r') as f:
+            reader = csv.reader(f, skipinitialspace=True)
+            header = next(reader, None)
+            for line_num, row in enumerate(reader, start=2):
+                if len(row) != len(header):
+                    raise ValueError(f"Błąd w CSV (linia {line_num}): zła liczba pól w wierszu.")
+
         try:
             return pd.read_csv(self.file_path, skipinitialspace=True)
         except pd.errors.ParserError as e:
@@ -126,6 +135,9 @@ class ProjectData:
         unknown_cols = actual_columns - expected_columns
         if unknown_cols:
             raise ValueError(f"Bląd w CSV: Nieznana kolumna {unknown_cols}.")
+
+        if not self.allow_missing and self.data.isna().any().any():
+            raise ValueError("Błąd w CSV: Brak wartości w pliku test.csv.")
 
         for col in self.data.columns:
             valid_states = set(self.network_desc.variables[col]["states"])
