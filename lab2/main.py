@@ -256,7 +256,7 @@ class KnowledgeBase:
         """Buduje i dodaje trzy wymagane typy aksjomatów."""
         for pkg_name, pkg_data in self.repo.packages.items():
 
-            # (A1) W środowisku może być zainstalowana co najwyżej jedna wersja pakietu
+            # W środowisku może być zainstalowana co najwyżej jedna wersja pakietu
             ver_vars = [self.x[(pkg_name, v)] for v in pkg_data.keys()]
             if ver_vars:
                 self._add_axiom(
@@ -268,7 +268,7 @@ class KnowledgeBase:
                 raw_v = ver_data["raw_version"]
                 p_v_var = self.x[(pkg_name, ver_tuple)]
 
-                # (A2) Zależności: zainstalowanie p==v pociąga za sobą jego wymagania
+                # Zależności: zainstalowanie p==v pociąga za sobą jego wymagania
                 for req in ver_data["requires"]:
                     alt_vars = []
                     # Zbieranie zmiennych pasujących do alternatyw (operator |)
@@ -281,7 +281,7 @@ class KnowledgeBase:
                         f"A2: {pkg_name}=={raw_v} wymaga {req.raw_text}"
                     )
 
-                # (A3) Konflikty: p==v wyklucza każdą pasującą wersję wskazanego pakietu
+                # Konflikty: p==v wyklucza każdą pasującą wersję wskazanego pakietu
                 for conf in ver_data["conflicts"]:
                     for alt_pkg, constraints in conf.parsed:
                         matches = get_matching_versions(self.repo, alt_pkg, constraints)
