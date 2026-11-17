@@ -31,6 +31,15 @@ def main():
         engine = QueryEngine(builder.model)
         engine.process_queries_from_file(queries_path)
 
+        print("\n--- OCENA MODELU NA TEST.CSV (ZADANIE 4.4) ---")
+        builder.evaluate_models(test_dataset)
+
+        print("\n--- PRZYKŁADY ROZUMOWANIA (ZADANIE 4.4) ---")
+        engine.show_reasoning_examples()
+
+        print("\n--- BADANIE D-SEPARACJI (ZADANIE 4.4) ---")
+        engine.check_d_separation()
+
 
     except ValueError as e:
         print(f"Błąd: {e}.")
