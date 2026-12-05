@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "name": "MN",
+    "description": "Pomiary stężenia radonu w domach jednorodzinnych w stanie Minnesota (USA) z EPA State Residential Radon Survey, lata 1987–1989. Krótkoterminowe pomiary w najniższej kondygnacji domu (w piwnicy albo, w domach bez piwnicy, na parterze); dom wybierano losowo w obrębie hrabstwa. Uran: średnie stężenie uranu w glebie hrabstwa (pomiary radiometryczne).",
+    "source": "EPA SRRS (srrs2.dat, cty.dat w wersji A. Gelmana i J. Hill, kopia w repozytorium pymc-examples); sąsiedztwo i granice hrabstw: U.S. Census Bureau. Pominięto 0 pomiarów z wyższych pięter albo z nieznanym piętrem.",
+    "references": [
+      "A. Gelman, J. Hill, Data Analysis Using Regression and Multilevel/Hierarchical Models, Cambridge University Press, 2007, rozdz. 12–13.",
+      "P. N. Price, A. V. Nero, A. Gelman, Bayesian prediction of mean indoor radon concentrations for Minnesota counties, Health Physics 71:922-936, 1996.",
+      "C.-Y. Lin, A. Gelman, P. N. Price, D. H. Krantz, Analysis of local decisions using hierarchical modeling, applied to home radon measurement and remediation, Statistical Science 14:305-337, 1999."
+    ],
+    "set": "k21"
+  },
+  "state": {
+    "code": "MN",
+    "name": "Minnesota",
+    "fips": "27"
+  },
+  "unit": "pCi/L",
+  "min_value": 0.1,
+  "action_level": 4.0,
+  "floor_levels": [
+    "piwnica",
+    "parter"
+  ]
+}

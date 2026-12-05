@@ -1,0 +1,976 @@
+{
+  "katalog": "zestawy/k21",
+  "dane": {
+    "zestaw": "k21",
+    "stan": {
+      "code": "MN",
+      "name": "Minnesota",
+      "fips": "27"
+    },
+    "domy_uczace": 728,
+    "domy_testowe": 191,
+    "domy_testowe_nowe_hrabstwa": 63,
+    "hrabstwa_w_stanie": 87,
+    "hrabstwa_uczace": 75,
+    "hrabstwa_tylko_test": 10,
+    "hrabstwa_bez_pomiarow": 2,
+    "kody_tylko_test": [
+      "27023",
+      "27039",
+      "27061",
+      "27087",
+      "27111",
+      "27129",
+      "27131",
+      "27151",
+      "27159",
+      "27171"
+    ],
+    "kody_bez_pomiarow": [
+      "27051",
+      "27125"
+    ],
+    "nj_min": 1,
+    "nj_mediana": 4.0,
+    "nj_maks": 100,
+    "nj_1_dom": 4,
+    "nj_do_3_domow": 29,
+    "odsetek_piwnica": 83.1043956043956,
+    "pietra": {
+      "piwnica": {
+        "n": 605,
+        "srednia_geom": 3.6866768891540795,
+        "odsetek_powyzej_4": 48.4297520661157
+      },
+      "parter": {
+        "n": 123,
+        "srednia_geom": 1.9716362207528695,
+        "odsetek_powyzej_4": 23.577235772357724
+      }
+    },
+    "srednia_y_stan": 1.1989823611026817,
+    "najwyzsze_y": [
+      {
+        "county": "27073",
+        "n": 2,
+        "y_srednia": 2.598695723979038,
+        "name": "Lac qui Parle"
+      },
+      {
+        "county": "27101",
+        "n": 1,
+        "y_srednia": 2.4932054526026954,
+        "name": "Murray"
+      },
+      {
+        "county": "27167",
+        "n": 1,
+        "y_srednia": 2.2300144001592104,
+        "name": "Wilkin"
+      },
+      {
+        "county": "27165",
+        "n": 3,
+        "y_srednia": 2.2291741624312964,
+        "name": "Watonwan"
+      },
+      {
+        "county": "27103",
+        "n": 3,
+        "y_srednia": 2.1894304572579197,
+        "name": "Nicollet"
+      }
+    ],
+    "najnizsze_y": [
+      {
+        "county": "27075",
+        "n": 8,
+        "y_srednia": 0.3035316201867322,
+        "name": "Lake"
+      },
+      {
+        "county": "27161",
+        "n": 4,
+        "y_srednia": 0.4347478509223499,
+        "name": "Waseca"
+      },
+      {
+        "county": "27091",
+        "n": 5,
+        "y_srednia": 0.4664530494190913,
+        "name": "Martin"
+      },
+      {
+        "county": "27133",
+        "n": 1,
+        "y_srednia": 0.47000362924573563,
+        "name": "Rock"
+      },
+      {
+        "county": "27071",
+        "n": 6,
+        "y_srednia": 0.47537189164866295,
+        "name": "Koochiching"
+      }
+    ]
+  },
+  "prior_ppc": {
+    "dobrane": {
+      "geom_hrabstwo": {
+        "mediana": 2.773304295594281,
+        "ci89_low": 0.4791857296616009,
+        "ci89_high": 16.465326482368408
+      },
+      "odsetek_powyzej_4": {
+        "mediana": 36.46978021978022,
+        "ci89_low": 0.0,
+        "ci89_high": 96.16140109890108
+      },
+      "stosunek_hrabstw": {
+        "mediana": 4.952742057507207,
+        "ci89_low": 1.1938763034942808,
+        "ci89_high": 109.80818359104019
+      },
+      "stosunek_pieter": {
+        "mediana": 0.9767266999116342,
+        "ci89_low": 0.20561666164181328,
+        "ci89_high": 4.849312582234372
+      }
+    },
+    "nieinformacyjne": {
+      "geom_hrabstwo": {
+        "mediana": 1.1812005730261768,
+        "ci89_low": 5.819798286321342e-10,
+        "ci89_high": 4539099490.77664
+      },
+      "odsetek_powyzej_4": {
+        "mediana": 46.77197802197802,
+        "ci89_low": 2.4649725274725287,
+        "ci89_high": 96.573489010989
+      },
+      "stosunek_hrabstw": {
+        "mediana": 78957648447908.94,
+        "ci89_low": 34.609092518401845,
+        "ci89_high": 6.49745607457257e+40
+      },
+      "stosunek_pieter": {
+        "mediana": 0.7902861791138425,
+        "ci89_low": 1.3509183245658348e-07,
+        "ci89_high": 7192387.70741083
+      }
+    }
+  },
+  "parametryzacje": [
+    {
+      "model": "M2",
+      "parametryzacja": "scentrowana",
+      "target_accept": 0.8,
+      "seed": 2026,
+      "czas_s": 16.37,
+      "divergences": 0,
+      "sigma_a_rhat": 1.0044040527847975,
+      "sigma_a_ess_bulk": 846.0107126760802,
+      "sigma_a_ess_tail": 1104.8810246803957,
+      "min_a_ess_bulk": 2960.5302768774172,
+      "ess_na_sekunde": 51.676831959390576
+    },
+    {
+      "model": "M2",
+      "parametryzacja": "scentrowana",
+      "target_accept": 0.8,
+      "seed": 2027,
+      "czas_s": 15.55,
+      "divergences": 0,
+      "sigma_a_rhat": 1.002173986599872,
+      "sigma_a_ess_bulk": 660.0095290651432,
+      "sigma_a_ess_tail": 1060.9913034122928,
+      "min_a_ess_bulk": 2491.0719844182786,
+      "ess_na_sekunde": 42.43523100213916
+    },
+    {
+      "model": "M2",
+      "parametryzacja": "scentrowana",
+      "target_accept": 0.8,
+      "seed": 2028,
+      "czas_s": 15.44,
+      "divergences": 0,
+      "sigma_a_rhat": 1.0016558577488757,
+      "sigma_a_ess_bulk": 750.0905831968644,
+      "sigma_a_ess_tail": 1090.0273439995024,
+      "min_a_ess_bulk": 2868.182315130041,
+      "ess_na_sekunde": 48.59430121520158
+    },
+    {
+      "model": "M2",
+      "parametryzacja": "niescentrowana",
+      "target_accept": 0.8,
+      "seed": 2026,
+      "czas_s": 15.75,
+      "divergences": 0,
+      "sigma_a_rhat": 1.0015706700783449,
+      "sigma_a_ess_bulk": 1260.9364534711533,
+      "sigma_a_ess_tail": 1577.8058373930448,
+      "min_a_ess_bulk": 3601.0275066766267,
+      "ess_na_sekunde": 80.04738926618666
+    },
+    {
+      "model": "M2",
+      "parametryzacja": "niescentrowana",
+      "target_accept": 0.8,
+      "seed": 2027,
+      "czas_s": 15.88,
+      "divergences": 0,
+      "sigma_a_rhat": 1.0043453208711544,
+      "sigma_a_ess_bulk": 1364.6375250383815,
+      "sigma_a_ess_tail": 1690.2287034764547,
+      "min_a_ess_bulk": 3563.3491931113344,
+      "ess_na_sekunde": 85.91497231933847
+    },
+    {
+      "model": "M2",
+      "parametryzacja": "niescentrowana",
+      "target_accept": 0.8,
+      "seed": 2028,
+      "czas_s": 16.14,
+      "divergences": 0,
+      "sigma_a_rhat": 1.0016234791543475,
+      "sigma_a_ess_bulk": 1109.31301948596,
+      "sigma_a_ess_tail": 1719.2425536347491,
+      "min_a_ess_bulk": 3567.1835685470314,
+      "ess_na_sekunde": 68.72791101633128
+    },
+    {
+      "model": "M3",
+      "parametryzacja": "scentrowana",
+      "target_accept": 0.8,
+      "seed": 2026,
+      "czas_s": 16.11,
+      "divergences": 3,
+      "sigma_a_rhat": 1.024972758915413,
+      "sigma_a_ess_bulk": 151.07641597513552,
+      "sigma_a_ess_tail": 155.3191699629295,
+      "min_a_ess_bulk": 641.1852065169912,
+      "ess_na_sekunde": 9.376911424347979
+    },
+    {
+      "model": "M3",
+      "parametryzacja": "scentrowana",
+      "target_accept": 0.8,
+      "seed": 2027,
+      "czas_s": 16.07,
+      "divergences": 1,
+      "sigma_a_rhat": 1.0846511641350547,
+      "sigma_a_ess_bulk": 61.92643106969384,
+      "sigma_a_ess_tail": 110.48953120464458,
+      "min_a_ess_bulk": 406.15879517326755,
+      "ess_na_sekunde": 3.8543372568336243
+    },
+    {
+      "model": "M3",
+      "parametryzacja": "scentrowana",
+      "target_accept": 0.8,
+      "seed": 2028,
+      "czas_s": 16.4,
+      "divergences": 9,
+      "sigma_a_rhat": 1.055564657564869,
+      "sigma_a_ess_bulk": 60.856403695166264,
+      "sigma_a_ess_tail": 93.75582414224428,
+      "min_a_ess_bulk": 410.14764829327595,
+      "ess_na_sekunde": 3.71129998311477
+    },
+    {
+      "model": "M3",
+      "parametryzacja": "niescentrowana",
+      "target_accept": 0.8,
+      "seed": 2026,
+      "czas_s": 16.65,
+      "divergences": 23,
+      "sigma_a_rhat": 1.0062721469773253,
+      "sigma_a_ess_bulk": 691.657731681301,
+      "sigma_a_ess_tail": 1031.6081518408876,
+      "min_a_ess_bulk": 1487.0368199890675,
+      "ess_na_sekunde": 41.53047611876676
+    },
+    {
+      "model": "M3",
+      "parametryzacja": "niescentrowana",
+      "target_accept": 0.8,
+      "seed": 2027,
+      "czas_s": 16.82,
+      "divergences": 0,
+      "sigma_a_rhat": 1.0012100842885083,
+      "sigma_a_ess_bulk": 1108.2218273012843,
+      "sigma_a_ess_tail": 1436.2209582768937,
+      "min_a_ess_bulk": 2668.84270220586,
+      "ess_na_sekunde": 65.89349629698931
+    },
+    {
+      "model": "M3",
+      "parametryzacja": "niescentrowana",
+      "target_accept": 0.8,
+      "seed": 2028,
+      "czas_s": 16.49,
+      "divergences": 0,
+      "sigma_a_rhat": 1.0037172121251494,
+      "sigma_a_ess_bulk": 1076.799429565882,
+      "sigma_a_ess_tail": 1209.1101636010849,
+      "min_a_ess_bulk": 2484.1663841931145,
+      "ess_na_sekunde": 65.29498867379131
+    },
+    {
+      "model": "M3",
+      "parametryzacja": "scentrowana (ta=0.95)",
+      "target_accept": 0.95,
+      "seed": 2026,
+      "czas_s": 18.54,
+      "divergences": 462,
+      "sigma_a_rhat": 1.3129297664179678,
+      "sigma_a_ess_bulk": 10.387917522080444,
+      "sigma_a_ess_tail": 9.124703827075782,
+      "min_a_ess_bulk": 11.084952035883006,
+      "ess_na_sekunde": 0.5602903208237283
+    }
+  ],
+  "diagnostyki": {
+    "M0": {
+      "divergences": 0,
+      "max_rhat": 1.0009393861343494,
+      "min_ess_bulk": 3780.228742393616,
+      "min_ess_tail": 3011.374031556976,
+      "czas_s": 14.08,
+      "target_accept": 0.85,
+      "draws": 1000
+    },
+    "M1": {
+      "divergences": 0,
+      "max_rhat": 1.0073876268679332,
+      "min_ess_bulk": 3133.093725788995,
+      "min_ess_tail": 2358.833256648898,
+      "min_a_ess_bulk": 3625.7224851236997,
+      "min_a_ess_tail": 2358.833256648898,
+      "czas_s": 15.18,
+      "target_accept": 0.85,
+      "draws": 1000
+    },
+    "M2": {
+      "divergences": 0,
+      "max_rhat": 1.005086541263954,
+      "min_ess_bulk": 1735.8386338143227,
+      "min_ess_tail": 2252.516178935234,
+      "sigma_a_rhat": 1.0011072478338727,
+      "sigma_a_ess_bulk": 1735.8386338143227,
+      "sigma_a_ess_tail": 2252.516178935234,
+      "min_a_ess_bulk": 4754.43646030045,
+      "min_a_ess_tail": 2453.2158887563137,
+      "czas_s": 16.42,
+      "target_accept": 0.85,
+      "draws": 1000
+    },
+    "M3": {
+      "divergences": 0,
+      "max_rhat": 1.0040405600742295,
+      "min_ess_bulk": 802.0797900482063,
+      "min_ess_tail": 1098.3043202689398,
+      "sigma_a_rhat": 1.003460084292361,
+      "sigma_a_ess_bulk": 802.0797900482063,
+      "sigma_a_ess_tail": 1098.3043202689398,
+      "min_a_ess_bulk": 2033.267990391447,
+      "min_a_ess_tail": 2141.0185641367443,
+      "czas_s": 17.0,
+      "target_accept": 0.9,
+      "draws": 1000
+    },
+    "M4": {
+      "divergences": 0,
+      "max_rhat": 1.0062903312631424,
+      "min_ess_bulk": 650.7850212741739,
+      "min_ess_tail": 481.0183255738456,
+      "min_a_ess_bulk": 1526.353955213097,
+      "min_a_ess_tail": 1078.5133836451266,
+      "czas_s": 23.6,
+      "target_accept": 0.95,
+      "draws": 1500
+    }
+  },
+  "m2_parametry": {
+    "mu_a": {
+      "mediana": 1.4366700578432454,
+      "ci89_low": 1.3426278123048103,
+      "ci89_high": 1.5329237919420207,
+      "srednia": 1.4374414085302514
+    },
+    "beta": {
+      "mediana": -0.7065290305542047,
+      "ci89_low": -0.8322701186509817,
+      "ci89_high": -0.5793292652009571,
+      "srednia": -0.705643582585827
+    },
+    "e_beta": {
+      "mediana": 0.49335364477134624,
+      "ci89_low": 0.4350605254655844,
+      "ci89_high": 0.5602740418593726,
+      "srednia": 0.4953756592064957
+    },
+    "sigma_a": {
+      "mediana": 0.3403773273156646,
+      "ci89_low": 0.2631346425369291,
+      "ci89_high": 0.4309017896449018,
+      "srednia": 0.3428140534319907
+    },
+    "sigma_y": {
+      "mediana": 0.7631998580532013,
+      "ci89_low": 0.7309791505919175,
+      "ci89_high": 0.7979626984653496,
+      "srednia": 0.7633977146461047
+    },
+    "ICC": {
+      "mediana": 0.16619144357949744,
+      "ci89_low": 0.10470815889612078,
+      "ci89_high": 0.24426169844207005,
+      "srednia": 0.16932153727088012
+    },
+    "n_star": {
+      "mediana": 5.017156956577391,
+      "ci89_low": 3.0939698692597193,
+      "ci89_high": 8.550354453390538,
+      "srednia": 5.348801720257257
+    }
+  },
+  "najsilniej_sciagane": [
+    {
+      "county": "27073",
+      "name": "Lac qui Parle",
+      "n": 2,
+      "a_m1": 2.4988189677688064,
+      "a_m2": 1.8618809110294245,
+      "roznica": 0.6369380567393819
+    },
+    {
+      "county": "27133",
+      "name": "Rock",
+      "n": 1,
+      "a_m1": 0.6833161335888578,
+      "a_m2": 1.2726592874963876,
+      "roznica": 0.5893431539075298
+    },
+    {
+      "county": "27165",
+      "name": "Watonwan",
+      "n": 3,
+      "a_m1": 2.3941755732938423,
+      "a_m2": 1.8989787196651347,
+      "roznica": 0.4951968536287077
+    },
+    {
+      "county": "27031",
+      "name": "Cook",
+      "n": 2,
+      "a_m1": 0.7474920765772595,
+      "a_m2": 1.219713739902105,
+      "roznica": 0.4722216633248455
+    },
+    {
+      "county": "27161",
+      "name": "Waseca",
+      "n": 4,
+      "a_m1": 0.6550335796118256,
+      "a_m2": 1.0706188086531832,
+      "roznica": 0.41558522904135753
+    },
+    {
+      "county": "27091",
+      "name": "Martin",
+      "n": 5,
+      "a_m1": 0.6376116608220043,
+      "a_m2": 1.0272115655937784,
+      "roznica": 0.3895999047717741
+    }
+  ],
+  "m3_parametry": {
+    "g0": {
+      "mediana": 1.4387360481351443,
+      "ci89_low": 1.3745566056481962,
+      "ci89_high": 1.5043218259701616,
+      "srednia": 1.4392407761137709
+    },
+    "g1": {
+      "mediana": 0.7542125080463822,
+      "ci89_low": 0.5850747888471393,
+      "ci89_high": 0.91192313764591,
+      "srednia": 0.751349924467142
+    },
+    "2_do_g1": {
+      "mediana": 1.6867106539574,
+      "ci89_low": 1.5001167532079531,
+      "ci89_high": 1.88155197276469,
+      "srednia": 1.6876230353771506
+    },
+    "beta": {
+      "mediana": -0.6832547514777663,
+      "ci89_low": -0.8047952483289678,
+      "ci89_high": -0.5547710994435674,
+      "srednia": -0.6816916758185523
+    },
+    "e_beta": {
+      "mediana": 0.5049707604549403,
+      "ci89_low": 0.4471794784964953,
+      "ci89_high": 0.5742036818788822,
+      "srednia": 0.5072836954912375
+    },
+    "sigma_a": {
+      "mediana": 0.12954426487043144,
+      "ci89_low": 0.03339722031410714,
+      "ci89_high": 0.22972978896466226,
+      "srednia": 0.13125472641940408
+    },
+    "sigma_y": {
+      "mediana": 0.7676538655281344,
+      "ci89_low": 0.7356850335830304,
+      "ci89_high": 0.8024420136050635,
+      "srednia": 0.7680679960664143
+    },
+    "n_star": {
+      "mediana": 34.85739938068944,
+      "ci89_low": 10.720153264121661,
+      "ci89_high": 544.4710732071352,
+      "srednia": 14107.119082610741
+    },
+    "wyjasniona_wariancja": {
+      "mediana": 0.857516177509049,
+      "ci89_low": 0.4817151180986416,
+      "ci89_high": 0.9910324807827094,
+      "srednia": 0.8081255969259922
+    }
+  },
+  "m4_parametry": {
+    "g0": {
+      "mediana": 1.4389901155490619,
+      "ci89_low": 1.3756470276000645,
+      "ci89_high": 1.5069220059772117,
+      "srednia": 1.4397768854224933
+    },
+    "g1": {
+      "mediana": 0.7876001776219693,
+      "ci89_low": 0.6243108117575746,
+      "ci89_high": 0.9405062681827463,
+      "srednia": 0.7849176318906902
+    },
+    "beta": {
+      "mediana": -0.6750769003048593,
+      "ci89_low": -0.8195039023898146,
+      "ci89_high": -0.5300379957285326,
+      "srednia": -0.6756446964491787
+    },
+    "sigma_y": {
+      "mediana": 0.7604846194769099,
+      "ci89_low": 0.7281636004529677,
+      "ci89_high": 0.795774146185789,
+      "srednia": 0.7612793869859654
+    },
+    "sigma_a": {
+      "mediana": 0.12102238853326348,
+      "ci89_low": 0.02933390081075978,
+      "ci89_high": 0.22284072065951188,
+      "srednia": 0.12347046766401207
+    },
+    "sigma_beta": {
+      "mediana": 0.2935922320137181,
+      "ci89_low": 0.04487355558480442,
+      "ci89_high": 0.5134942432017816,
+      "srednia": 0.28924882492429127
+    },
+    "r_abeta": {
+      "mediana": 0.05456852547461935,
+      "ci89_low": -0.6113927342178869,
+      "ci89_high": 0.7136505564962932,
+      "srednia": 0.05485680039151085
+    }
+  },
+  "loo_tabela": [
+    {
+      "model": "M3",
+      "rank": 0,
+      "elpd_diff": 0.0,
+      "dse": 0.0,
+      "p_worse": NaN,
+      "diag_diff": "",
+      "diag_elpd": "",
+      "p": 19.56809200568819,
+      "elpd": -850.8006137907621,
+      "se": 24.540041853605405,
+      "weight": 0.8282707730864624
+    },
+    {
+      "model": "M4",
+      "rank": 1,
+      "elpd_diff": -2.957825954333547,
+      "dse": 2.777528838160832,
+      "p_worse": 0.85654229924255,
+      "diag_diff": "|elpd_diff| < 4",
+      "diag_elpd": "3 k̂ > 0.70",
+      "p": 37.56781246353142,
+      "elpd": -853.7584397450958,
+      "se": 25.354865285823408,
+      "weight": 2.06264234428869e-16
+    },
+    {
+      "model": "M2",
+      "rank": 2,
+      "elpd_diff": -8.14432167700404,
+      "dse": 5.1493523678160065,
+      "p_worse": 0.9431318934673002,
+      "diag_diff": "",
+      "diag_elpd": "1 k̂ > 0.70",
+      "p": 42.02200139351931,
+      "elpd": -858.9449354677661,
+      "se": 24.429390627028194,
+      "weight": 7.33464054551045e-16
+    },
+    {
+      "model": "M1",
+      "rank": 3,
+      "elpd_diff": -22.674981733529933,
+      "dse": 8.149611885533924,
+      "p_worse": 0.997301566976328,
+      "diag_diff": "",
+      "diag_elpd": "4 k̂ > 0.70",
+      "p": 67.24173284179851,
+      "elpd": -873.475595524292,
+      "se": 25.199687720516774,
+      "weight": 0.11277952830887543
+    },
+    {
+      "model": "M0",
+      "rank": 4,
+      "elpd_diff": -47.51336864686013,
+      "dse": 9.972659823219471,
+      "p_worse": 0.9999990527427568,
+      "diag_diff": "",
+      "diag_elpd": "",
+      "p": 3.6685234369437527,
+      "elpd": -898.3139824376223,
+      "se": 21.758307966056048,
+      "weight": 0.05894969860466111
+    }
+  ],
+  "loo_szczegoly": {
+    "M0": {
+      "elpd": -898.3139824376223,
+      "se": 21.758307966056048,
+      "p": 3.6685234369437527,
+      "pareto_k_max": 0.21896547923923407,
+      "pareto_k_powyzej_07": 0
+    },
+    "M1": {
+      "elpd": -873.475595524292,
+      "se": 25.199687720516774,
+      "p": 67.24173284179851,
+      "pareto_k_max": 0.8826850093122901,
+      "pareto_k_powyzej_07": 4
+    },
+    "M2": {
+      "elpd": -858.9449354677661,
+      "se": 24.429390627028194,
+      "p": 42.02200139351931,
+      "pareto_k_max": 0.8112333821233119,
+      "pareto_k_powyzej_07": 1
+    },
+    "M3": {
+      "elpd": -850.8006137907621,
+      "se": 24.540041853605405,
+      "p": 19.56809200568819,
+      "pareto_k_max": 0.5451872655451795,
+      "pareto_k_powyzej_07": 0
+    },
+    "M4": {
+      "elpd": -853.7584397450958,
+      "se": 25.354865285823408,
+      "p": 37.56781246353142,
+      "pareto_k_max": 0.7702902593329629,
+      "pareto_k_powyzej_07": 3
+    }
+  },
+  "wybrany_model": "M3",
+  "ppc": {
+    "piwnica": {
+      "obserwowany_procent": 47.43801652892562,
+      "pred_procent": {
+        "mediana": 45.950413223140494,
+        "ci89_low": 41.98347107438016,
+        "ci89_high": 49.917355371900825,
+        "srednia": 45.99376033057851
+      },
+      "bayes_p": 0.29075
+    },
+    "parter": {
+      "obserwowany_procent": 22.76422764227642,
+      "pred_procent": {
+        "mediana": 19.51219512195122,
+        "ci89_low": 13.821138211382115,
+        "ci89_high": 26.82926829268293,
+        "srednia": 19.94715447154471
+      },
+      "bayes_p": 0.278
+    }
+  },
+  "top5_ryzyko": [
+    {
+      "county": "27155",
+      "name": "Traverse",
+      "uranium": 1.645,
+      "n_train": 3,
+      "status": "dane uczące",
+      "geom_piw_med": 6.242281236222874,
+      "geom_piw_lo": 5.030841715894897,
+      "geom_piw_hi": 7.98657795790132,
+      "p_przekr_piwnica": 0.7177669068027256,
+      "p_przekr_parter": 0.38411898909149683
+    },
+    {
+      "county": "27081",
+      "name": "Lincoln",
+      "uranium": 1.56,
+      "n_train": 3,
+      "status": "dane uczące",
+      "geom_piw_med": 6.1340349974008275,
+      "geom_piw_lo": 4.976427052343891,
+      "geom_piw_hi": 7.997970152240916,
+      "p_przekr_piwnica": 0.7136133057725378,
+      "p_przekr_parter": 0.37968935963402783
+    },
+    {
+      "county": "27117",
+      "name": "Pipestone",
+      "uranium": 1.614,
+      "n_train": 2,
+      "status": "dane uczące",
+      "geom_piw_med": 6.1499161439681025,
+      "geom_piw_lo": 4.909138714214877,
+      "geom_piw_hi": 7.958788719307912,
+      "p_przekr_piwnica": 0.7113038829517866,
+      "p_przekr_parter": 0.3772013287807562
+    },
+    {
+      "county": "27055",
+      "name": "Houston",
+      "uranium": 1.655,
+      "n_train": 6,
+      "status": "dane uczące",
+      "geom_piw_med": 6.126315847732812,
+      "geom_piw_lo": 4.883949630470538,
+      "geom_piw_hi": 7.689307736691659,
+      "p_przekr_piwnica": 0.7068129250574346,
+      "p_przekr_parter": 0.37153273017828264
+    },
+    {
+      "county": "27169",
+      "name": "Winona",
+      "uranium": 1.589,
+      "n_train": 10,
+      "status": "dane uczące",
+      "geom_piw_med": 6.0083766225602755,
+      "geom_piw_lo": 4.912969155722533,
+      "geom_piw_hi": 7.408819257076295,
+      "p_przekr_piwnica": 0.699809822327057,
+      "p_przekr_parter": 0.36276690361634883
+    }
+  ],
+  "bez_danych_tabela": [
+    {
+      "county": "27023",
+      "name": "Chippewa",
+      "uranium": 1.315,
+      "n_train": 0,
+      "status": "tylko test.csv",
+      "geom_piw_med": 5.16792261198237,
+      "geom_piw_lo": 4.046082642350594,
+      "geom_piw_hi": 6.623287521511704,
+      "p_przekr_piwnica": 0.6293256495140425,
+      "p_przekr_parter": 0.2949550103408081
+    },
+    {
+      "county": "27039",
+      "name": "Dodge",
+      "uranium": 1.302,
+      "n_train": 0,
+      "status": "tylko test.csv",
+      "geom_piw_med": 5.127703904376271,
+      "geom_piw_lo": 4.077645851496302,
+      "geom_piw_hi": 6.563153480867171,
+      "p_przekr_piwnica": 0.6254036297786817,
+      "p_przekr_parter": 0.29134704154816654
+    },
+    {
+      "county": "27051",
+      "name": "Grant",
+      "uranium": 1.48,
+      "n_train": 0,
+      "status": "brak pomiarów",
+      "geom_piw_med": 5.655189789835815,
+      "geom_piw_lo": 4.402220759099197,
+      "geom_piw_hi": 7.273306762523617,
+      "p_przekr_piwnica": 0.6710182931336831,
+      "p_przekr_parter": 0.3349996846881971
+    },
+    {
+      "county": "27061",
+      "name": "Itasca",
+      "uranium": 0.515,
+      "n_train": 0,
+      "status": "tylko test.csv",
+      "geom_piw_med": 2.5427228748807473,
+      "geom_piw_lo": 1.9969998692451125,
+      "geom_piw_hi": 3.363856036075553,
+      "p_przekr_piwnica": 0.2857322601648399,
+      "p_przekr_parter": 0.07627020728654137
+    },
+    {
+      "county": "27087",
+      "name": "Mahnomen",
+      "uranium": 1.161,
+      "n_train": 0,
+      "status": "tylko test.csv",
+      "geom_piw_med": 4.700217233892051,
+      "geom_piw_lo": 3.7299575978830206,
+      "geom_piw_hi": 6.053902883358425,
+      "p_przekr_piwnica": 0.5840891678155087,
+      "p_przekr_parter": 0.25598071318562043
+    },
+    {
+      "county": "27111",
+      "name": "Otter Tail",
+      "uranium": 0.815,
+      "n_train": 0,
+      "status": "tylko test.csv",
+      "geom_piw_med": 3.5960602470385035,
+      "geom_piw_lo": 2.8545376199621084,
+      "geom_piw_hi": 4.61951750377185,
+      "p_przekr_piwnica": 0.44806704053417706,
+      "p_przekr_parter": 0.1589571289387706
+    },
+    {
+      "county": "27125",
+      "name": "Red Lake",
+      "uranium": 1.031,
+      "n_train": 0,
+      "status": "brak pomiarów",
+      "geom_piw_med": 4.286051894199559,
+      "geom_piw_lo": 3.364921078223895,
+      "geom_piw_hi": 5.5476611772393944,
+      "p_przekr_piwnica": 0.5368762618179074,
+      "p_przekr_parter": 0.21901290368648207
+    },
+    {
+      "county": "27129",
+      "name": "Renville",
+      "uranium": 1.463,
+      "n_train": 0,
+      "status": "tylko test.csv",
+      "geom_piw_med": 5.619599242828921,
+      "geom_piw_lo": 4.3612159438512474,
+      "geom_piw_hi": 7.204821808435913,
+      "p_przekr_piwnica": 0.6661848980290085,
+      "p_przekr_parter": 0.33054424302068824
+    },
+    {
+      "county": "27131",
+      "name": "Rice",
+      "uranium": 1.213,
+      "n_train": 0,
+      "status": "tylko test.csv",
+      "geom_piw_med": 4.844505739384405,
+      "geom_piw_lo": 3.8713954104025388,
+      "geom_piw_hi": 6.236084724850732,
+      "p_przekr_piwnica": 0.5998659780141303,
+      "p_przekr_parter": 0.2686589812808487
+    },
+    {
+      "county": "27151",
+      "name": "Swift",
+      "uranium": 1.372,
+      "n_train": 0,
+      "status": "tylko test.csv",
+      "geom_piw_med": 5.325424093820269,
+      "geom_piw_lo": 4.217298848963927,
+      "geom_piw_hi": 6.7591682272895195,
+      "p_przekr_piwnica": 0.6437490262658261,
+      "p_przekr_parter": 0.30800784857491537
+    },
+    {
+      "county": "27159",
+      "name": "Wadena",
+      "uranium": 0.511,
+      "n_train": 0,
+      "status": "tylko test.csv",
+      "geom_piw_med": 2.5256047144612506,
+      "geom_piw_lo": 2.0034273440828825,
+      "geom_piw_hi": 3.3025349474261785,
+      "p_przekr_piwnica": 0.2815844691712664,
+      "p_przekr_parter": 0.07473648370440847
+    },
+    {
+      "county": "27171",
+      "name": "Wright",
+      "uranium": 0.914,
+      "n_train": 0,
+      "status": "tylko test.csv",
+      "geom_piw_med": 3.9137414463811515,
+      "geom_piw_lo": 3.0935379068782702,
+      "geom_piw_hi": 4.999484322030325,
+      "p_przekr_piwnica": 0.4906609350254672,
+      "p_przekr_parter": 0.1861938497310643
+    }
+  ],
+  "test_ocena": [
+    {
+      "model": "M0",
+      "log_dens_znane": -1.260651433401799,
+      "log_dens_nowe": -1.0724986767935771,
+      "rmse_znane": 0.8537170737796449,
+      "rmse_nowe": 0.6842416137646643
+    },
+    {
+      "model": "M1",
+      "log_dens_znane": -1.2132259081087817,
+      "log_dens_nowe": -1.368802935514519,
+      "rmse_znane": 0.8238851020836377,
+      "rmse_nowe": 0.8306654291599708
+    },
+    {
+      "model": "M2",
+      "log_dens_znane": -1.194755997068801,
+      "log_dens_nowe": -1.0599863629622168,
+      "rmse_znane": 0.8034286748092305,
+      "rmse_nowe": 0.6666450027374113
+    },
+    {
+      "model": "M3",
+      "log_dens_znane": -1.1918056589094796,
+      "log_dens_nowe": -1.0071275118257885,
+      "rmse_znane": 0.798473706455681,
+      "rmse_nowe": 0.6386524048945343
+    },
+    {
+      "model": "M4",
+      "log_dens_znane": -1.1833664479811217,
+      "log_dens_nowe": -1.0037661194463332,
+      "rmse_znane": 0.7942244501544906,
+      "rmse_nowe": 0.6396812777162676
+    },
+    {
+      "model": "Naiwna",
+      "log_dens_znane": -1.239641866974618,
+      "log_dens_nowe": -1.1096943415185523,
+      "rmse_znane": 0.8351251627828256,
+      "rmse_nowe": 0.7106340474346979
+    }
+  ],
+  "wykresy": {
+    "dane": "wykresy\\zad1_dane.png",
+    "prior": "wykresy\\zad2_prior_predictive.png",
+    "lejek": "wykresy\\zad2_lejek.png",
+    "sciaganie": "wykresy\\zad2_sciaganie.png",
+    "uran": "wykresy\\zad3_uran.png",
+    "ppc": "wykresy\\zad4_ppc.png"
+  }
+}
